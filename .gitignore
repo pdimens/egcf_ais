@@ -1,3 +1,4 @@
 relative_genomes/
 aquatic_relatives.fasta.gz
 *.fasta
+baitstools/
